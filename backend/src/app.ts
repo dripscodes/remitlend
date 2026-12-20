@@ -23,6 +23,7 @@ import userRoutes from './routes/userRoutes.js';
 import notificationsRoutes from './routes/notificationsRoutes.js';
 import eventRoutes from './routes/eventRoutes.js';
 import remittanceRoutes from './routes/remittanceRoutes.js';
+import corridorLimitRoutes from './routes/corridorLimitRoutes.js';
 import transactionRoutes from './routes/transactionRoutes.js';
 import statementRoutes from './routes/statementRoutes.js';
 import orphanedTxRoutes from './routes/orphanedTxRoutes.js';
@@ -548,6 +549,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/notifications', notificationsRoutes);
 app.use('/api/events', eventRoutes);
 app.use('/api/remittances', remittanceRoutes);
+app.use('/api/corridor-limits', corridorLimitRoutes);
 app.use('/api/transactions', transactionRoutes);
 app.use('/api/statements', statementRoutes);
 
