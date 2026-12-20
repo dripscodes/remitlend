@@ -23,6 +23,7 @@ import userRoutes from './routes/userRoutes.js';
 import notificationsRoutes from './routes/notificationsRoutes.js';
 import eventRoutes from './routes/eventRoutes.js';
 import remittanceRoutes from './routes/remittanceRoutes.js';
+import beneficiaryRoutes from './routes/beneficiaryRoutes.js';
 import transactionRoutes from './routes/transactionRoutes.js';
 import statementRoutes from './routes/statementRoutes.js';
 import orphanedTxRoutes from './routes/orphanedTxRoutes.js';
@@ -548,6 +549,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/notifications', notificationsRoutes);
 app.use('/api/events', eventRoutes);
 app.use('/api/remittances', remittanceRoutes);
+app.use('/api/beneficiaries', beneficiaryRoutes);
 app.use('/api/transactions', transactionRoutes);
 app.use('/api/statements', statementRoutes);
 
@@ -564,6 +566,7 @@ app.use('/api/v1/analytics', analyticsRoutes);
 app.use('/api/v1/admin/data-quality', dataQualityRoutes);
 app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/remittances', remittanceRoutes);
+app.use('/api/v1/beneficiaries', beneficiaryRoutes);
 app.use('/api/v1/transactions', transactionRoutes);
 
 // Orphaned transaction reconciliation routes (issue #858)
